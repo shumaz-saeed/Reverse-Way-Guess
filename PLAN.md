@@ -303,4 +303,5 @@ Manual checks on a phone or emulator:
 
 ## 16. Phase status
 
-- Detailed offline plan written. No app code yet.
+- Detailed offline plan written.
+- Playable offline Flutter build added: typed match, dictionary checks, on-device voice with typing fallback, scoring, solo, and settings.

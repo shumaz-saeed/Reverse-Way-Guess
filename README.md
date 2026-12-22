@@ -4,15 +4,21 @@ A same-phone word game. Player 1 says or types a real word. The app reverses the
 
 Example: **garden** is spoken as **nedrag**.
 
-The game is built to run completely offline. Speech uses the phone's own engines. The word list ships inside the app. There is no paid API and no cloud speech service.
+The game runs completely offline. Speech uses the phone's own engines. The word list ships inside the app. There is no paid API and no cloud speech service.
 
-The detailed build plan is in [PLAN.md](PLAN.md). Build in that phase order. A typed match must work in airplane mode before voice or polish is added.
-
-## Run later
-
-After the Flutter app exists:
+## Run
 
 ```bash
 flutter pub get
+flutter test
 flutter run
 ```
+
+On this Linux machine you can also run:
+
+```bash
+flutter run -d linux
+flutter run -d chrome
+```
+
+The detailed build plan is in [PLAN.md](PLAN.md).
